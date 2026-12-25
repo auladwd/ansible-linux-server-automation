@@ -1,0 +1,11 @@
+---
+- name: Configure and harden Linux web servers
+  hosts: webservers
+  become: true
+  roles:
+    - role: common
+      tags: [common, hardening]
+    - role: nginx
+      tags: [nginx, web]
+    - role: docker
+      tags: [docker]

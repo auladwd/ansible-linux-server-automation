@@ -1,0 +1,26 @@
+---
+- name: Verify the deployed servers
+  hosts: webservers
+  gather_facts: false
+  tasks:
+    - name: Check Nginx answers over HTTP
+      ansible.builtin.uri:
+        url: "http://{{ ansible_host }}"
+        status_code: 200
+        return_content: true
+      delegate_to: localhost
+      become: false
+      register: http_check
+
+    - name: Show the page title served by each host
+      ansible.builtin.debug:
+        msg: "{{ inventory_hostname }} ({{ ansible_host }}) -> HTTP {{ http_check.status }}"
+
+    - name: Check Docker is installed
+      ansible.builtin.command: docker --version
+      register: docker_version
+      changed_when: false
+
+    - name: Show Docker version
+      ansible.builtin.debug:
+        msg: "{{ inventory_hostname }} -> {{ docker_version.stdout }}"

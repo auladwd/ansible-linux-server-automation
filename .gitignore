@@ -1,0 +1,11 @@
+# Real inventory contains server IPs - keep it local
+inventory/hosts.ini
+
+# Ansible Vault secrets - never commit
+inventory/group_vars/vault.yml
+.vault_pass
+
+# Local artifacts
+*.retry
+__pycache__/
+.ansible/

@@ -1,0 +1,6 @@
+---
+# Example only. Real secrets go in vault.yml, encrypted with Ansible Vault:
+#   cp inventory/group_vars/vault.yml.example inventory/group_vars/vault.yml
+#   ansible-vault encrypt inventory/group_vars/vault.yml
+# vault.yml is git-ignored. Never commit a real secret.
+vault_example_api_token: "replace-me"

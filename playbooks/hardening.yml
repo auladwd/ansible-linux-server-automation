@@ -1,0 +1,6 @@
+---
+- name: Apply baseline hardening only
+  hosts: webservers
+  become: true
+  roles:
+    - role: common
