@@ -123,6 +123,13 @@ template — proof the same playbook produced correctly differentiated hosts.
 - **No secrets in the repo.** Inventory IPs, keys, and Vault files never
   get committed; the `.gitignore` enforces it.
 
+## Screenshots
+<img width="962" height="1017" alt="01-ansible-deploy" src="https://github.com/user-attachments/assets/3eebb890-0dc8-42ea-ad0d-9aad73c4559a" />
+<img width="956" height="942" alt="02-idempotency-proof" src="https://github.com/user-attachments/assets/e4ca59be-a7b4-4bc8-a4d8-a922ecef390d" />
+<img width="958" height="1026" alt="03-verify-and-headers" src="https://github.com/user-attachments/assets/578a8538-9b1c-40fe-ab2a-ae1273e52f65" />
+<img width="958" height="620" alt="04-live-web-servers" src="https://github.com/user-attachments/assets/8ab17277-6073-4c5d-96de-84495a619827" />
+
+
 ## Cost note
 
 The AWS walkthrough uses two `t3.micro` instances. Terminate them when you
