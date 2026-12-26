@@ -9,3 +9,9 @@ inventory/group_vars/vault.yml
 *.retry
 __pycache__/
 .ansible/
+
+# SSH private keys - never commit
+*.pem
+*.key
+*.ppk
+id_rsa*
