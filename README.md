@@ -1,5 +1,7 @@
 # Ansible Linux Server Automation
 
+![CI](https://github.com/auladwd/ansible-linux-server-automation/actions/workflows/ansible-ci.yml/badge.svg)
+
 Configure and harden Ubuntu web servers end to end with Ansible — from a
 WSL Ubuntu control node to AWS EC2 targets. One command turns a fresh
 instance into a hardened server running Nginx and Docker, and running it
@@ -125,9 +127,21 @@ template — proof the same playbook produced correctly differentiated hosts.
 
 ## Screenshots
 <img width="962" height="1017" alt="01-ansible-deploy" src="https://github.com/user-attachments/assets/3eebb890-0dc8-42ea-ad0d-9aad73c4559a" />
+
+*First deploy run: PLAY RECAP shows changed=21, failed=0 - the full baseline applied cleanly.*
+
 <img width="956" height="942" alt="02-idempotency-proof" src="https://github.com/user-attachments/assets/e4ca59be-a7b4-4bc8-a4d8-a922ecef390d" />
+
+*Second run (idempotency check): changed=0 - re-running the playbook changes nothing.*
+
 <img width="958" height="1026" alt="03-verify-and-headers" src="https://github.com/user-attachments/assets/578a8538-9b1c-40fe-ab2a-ae1273e52f65" />
+
+*Verification playbook passing, including the HTTP security headers served by Nginx.*
+
 <img width="958" height="620" alt="04-live-web-servers" src="https://github.com/user-attachments/assets/8ab17277-6073-4c5d-96de-84495a619827" />
+
+*Live web server pages served by Nginx on the provisioned EC2 hosts, each showing its own hostname.*
+
 
 
 ## Cost note
